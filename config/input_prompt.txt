@@ -1,0 +1,16 @@
+### This is a user prompt for the API that calls the Cohere model
+
+Generate detailed test cases for the following UI or API description.
+
+Requirements for output format:
+- Number each test case sequentially as: Test Case 1, Test Case 2, etc.
+- For each test case, include:
+    • Category: Positive, Negative, or Edge
+    • Title:
+    • Pre-conditions: (if any)
+    • Test Steps: (numbered list)
+    • Expected Result:
+- Make the test cases professional and CSV-friendly.
+
+Description:
+{{USER_INPUT}}

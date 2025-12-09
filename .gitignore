@@ -1,0 +1,12 @@
+# Ignore environment file with API key
+.env
+
+# Ignore temporary files
+temp/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folder
+.venv/
